@@ -1,0 +1,6 @@
+a=(1,4,5,7,8,2,9)
+c=list(a)
+c.remove(a[-5])
+b=tuple(c)
+print(a[-5])
+print(b)
